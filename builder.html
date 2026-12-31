@@ -1,0 +1,20 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="preload" as="font" type="font/ttf" href="assets/fonts/manrope.ttf" crossorigin><title>Конструктор — Патисьер Крем</title>
+<link rel=stylesheet href="assets/css/style.css"><link rel=stylesheet href="assets/css/motion.css">
+<link rel="stylesheet" href="assets/css/pages.css"><link rel="stylesheet" href="assets/css/type.css"><link rel="stylesheet" href="assets/css/builder.css"><link rel="stylesheet" href="assets/css/buttons.css"><script defer src="assets/js/buttons.js"></script><body class="inner atelier" data-page="builder"><header><a href="index.html" class="logo"><img src="assets/images/logo.svg" alt="Патисьер Крем"></a>
+<nav><a href="studio.html">О студии</a><a href="catalog.html">Каталог</a><a href="fillings.html">Начинки</a><a href="gallery.html">Галерея</a><a href="order.html">Как заказать</a><a aria-current="page" href="builder.html">Конструктор</a></nav>
+<button class=bag onclick="openBag()"><svg width="23" height="26" viewBox="0 0 24 26" fill=none stroke=currentColor stroke-width="1.4"><path d="M4 8H20L22 24H2ZM8 11V6a4 4 0 0 1 8 0v5"/></svg> Корзина <span id=count>0</span></button><button class=menu onclick="document.querySelector('nav').classList.toggle('show')">☰</button></header>
+<div id="atelier">
+<div id="portrait">
+<div class="plateCaption">ПАТИСЬЕР КРЕМ　 /　 ЛИПЕЦК</div>
+<canvas width="1200" height="1180" id="cakeView" aria-label="Предпросмотр торта"></canvas>
+<button id="layersBtn">Посмотреть слои</button>
+</div>
+<div id="editor">
+<div id="steps"></div>
+<div id="eyebrow"></div><h1 id="heading"></h1>
+<div id="choices"></div>
+<div id="custom"><button id="refJump">Особая идея? Добавить фото и пожелания →</button></div>
+<div id="move"><button id="prevStep">← Назад</button><button class="btn" id="forward"></button></div>
+<div id="feedback" role="status"></div>
+</div></div><footer id=about><img width="260" style="filter:brightness(0) invert(1)" src="assets/images/logo.svg" alt="Патисьер Крем"><div>Липецк · <a class="addressMap" href="https://yandex.ru/maps/-/CXxojO9N" target="_blank" rel="noopener">ул. Свиридова, 10</a> · <a class="addressMap" href="https://yandex.ru/maps/-/CXxojS4P" target="_blank" rel="noopener">ул. Артемова, 5</a></div><div><a href="order.html">Как заказать</a>　<a href="https://vk.ru/sladkoezka2020">ВКонтакте →</a>　<a href="https://yandex.ru/maps/-/CXxAr48e">Яндекс Карты →</a></div></footer>
+<dialog><button class=close onclick="this.parentNode.close()">×</button><div id=body></div></dialog><script src="assets/js/common.js"></script><script src="assets/js/render.js"></script><script src="assets/js/builder.js"></script></html>

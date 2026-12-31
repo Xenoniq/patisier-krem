@@ -1,0 +1,97 @@
+.stage{background:#fffaef;isolation:isolate}
+.stage:before{display:none}
+.backdrop{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.backdrop:first-child{background:linear-gradient(90deg,#fffcf2aa,transparent 90%),url(../images/bg.webp) center/cover}
+.backdrop:nth-child(2){background:radial-gradient(ellipse at 29% 42%,#596c43,#273e2d 63%,#1c3123)}
+.backdrop:nth-child(3){background:radial-gradient(ellipse at 68% 50%,#fff5da,#e1e6bf 65%,#c9d4a9)}
+.backdrop:nth-child(4){background:radial-gradient(ellipse at 28% 42%,#ac5159,#772437 58%,#541729)}
+.backdrop:nth-child(5){background:linear-gradient(#fff9ee66,#fff9ee44),url(../images/bg.webp) center/cover}
+.backdrop:after{content:'';position:absolute;inset:0;opacity:.065;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' d='M0 0h170v170H0z'/%3E%3C/svg%3E")}
+.script{position:absolute;font:italic 500 24vw/1 'Cormorant Garamond';letter-spacing:-.06em;opacity:.075;white-space:nowrap;bottom:-4vw;left:-2vw;color:white}
+.backdrop:nth-child(3) .script{color:#54612c}
+.backdrop svg{width:100%;height:100%;position:absolute;inset:0}
+section{z-index:3;will-change:transform,opacity}
+section:nth-of-type(even){left:59%;width:38%;color:#fff7e7}
+section:nth-of-type(even) p,section:nth-of-type(even) small{color:#f3dec2}
+section:nth-of-type(even) .btn{background:#fff8e9;color:#293d2a;border:none}
+section:nth-of-type(even) .btn:hover{background:#f4dfb9}
+section h2{font-size:min(7vw,12svh)}
+#art{width:min(36vw,51svh);height:auto;aspect-ratio:1;left:0;top:0;z-index:2;pointer-events:none;will-change:transform}
+#art>*{position:absolute;left:0;top:0;width:100%;height:100%;background-size:200% 200%;background-repeat:no-repeat;transform-origin:center;will-change:transform,opacity}
+#art .fruit{background-image:url(../images/decor.webp)}
+#art .foundation{background-image:url(../images/base.webp)}
+#art .slice{background-image:url(../images/layers.webp)}
+#art .shade{background:radial-gradient(ellipse closest-side,#41230ec4,transparent);filter:blur(8px)}
+#art .glint{background:radial-gradient(closest-side,#fff5c3,#f3bd56 46%,transparent 60%);border-radius:50%}
+#next,aside{z-index:4;transition:color .4s}
+.dark #next{color:#fff6e3}.dark b,.dark aside a{border-color:#f6deae}.dark aside a.active{background:#fff3dd}
+header.solid{height:74px;background:#fffaf0f5;box-shadow:0 1px 0 #794e1b14}
+@media(min-aspect-ratio:1/1) and (min-width:701px){section:first-of-type{width:49%}h1{font-size:min(5.3vw,10svh)}}
+@media(max-aspect-ratio:1/1),(max-width:700px){
+ section:nth-of-type(n){left:3%;width:94%;top:27%}
+ section h2{font-size:min(12vw,6.6svh)}
+ #art{width:min(69vw,35svh)}
+ .script{font-size:38vw;bottom:5%}
+ .backdrop:first-child{background-position:66% center}
+ header.solid{height:63px}
+}
+
+/* Фирменный знак и шоколадный медальон */
+header .logo{height:100%;width:112px;display:grid;place-items:center;flex:none}
+header .logo img{width:192px;max-width:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;transition:width .32s ease}
+header.solid .logo img{width:151px}
+#art .medallion{
+ border-radius:50%;
+ background:radial-gradient(ellipse at 32% 15%,#723e27,#4a2217 46%,#30120c 87%);
+ box-shadow:inset 1px 2px 2px #e1946366,inset -2px -2px 3px #1e0806,2px 3px 0 #36170c,3px 6px 6px #37170766;
+}
+.medallion:before,.medallion:after{content:"";position:absolute}
+.medallion:before{inset:5%;border:1px solid #deb4777d;border-radius:50%}
+.medallion:after{
+ inset:10% -19%;
+ background:linear-gradient(125deg,#bd7830 13%,#fff5b4 40%,#dc9d48 62%,#ffe4a3 80%);
+ -webkit-mask:url(../images/logo.svg) center/contain no-repeat;
+ mask:url(../images/logo.svg) center/contain no-repeat;
+}
+@media(min-width:951px){
+ header{padding-right:clamp(125px,16vw,330px)}
+ nav{gap:clamp(16px,2.4vw,48px)}
+}
+@media(max-width:950px){
+ header .logo{width:92px}
+ header .logo img,header.solid .logo img{width:138px}
+ header .bag{margin-right:clamp(14px,5vw,55px)}
+}
+@media(max-width:360px){header .bag{font-size:0;gap:3px}}
+/* Матовое стекло и скользящий блик */
+body .btn,body .bag,body section:nth-of-type(even) .btn{
+ --glass:rgba(42,67,35,.93);--edge:#fcf9cf5c;--text:#fffdf1;
+ position:relative;isolation:isolate;overflow:hidden;
+ border:1px solid var(--edge);border-radius:50px;
+ color:var(--text);background:linear-gradient(165deg,#ffffff27,transparent 58%,#ffffff0d),var(--glass);
+ -webkit-backdrop-filter:blur(14px) saturate(135%);backdrop-filter:blur(14px) saturate(135%);
+ box-shadow:inset 0 1px 1px #ffffff57,inset 0 -1px 1px #44260512,0 5px 16px #422b1314;
+ transition:transform .32s ease,box-shadow .32s ease,border-color .32s ease;
+}
+body .btn.light,body .bag,body section:nth-of-type(even) .btn{
+ --glass:#fff9eec9;--edge:#ffffffd9;--text:#263f22;
+}
+body .btn.light{--edge:#636d455c;--glass:#fffaf36b}
+body .bag{padding:10px 16px;flex-shrink:0;--glass:#fffaf0db}
+.btn:after,.bag:after{
+ content:"";position:absolute;inset:-50% auto -50% -65%;width:50%;
+ pointer-events:none;transform:skewX(-22deg);
+ background:linear-gradient(90deg,transparent,#ffffff5e,transparent);
+}
+@keyframes sheen{to{transform:translateX(370%) skewX(-22deg)}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ body :is(.btn,.bag):hover{transform:translateY(-2px);box-shadow:inset 0 1px 2px #fffee4a8,0 8px 24px #442f192b}
+ :is(.btn,.bag):hover:after{animation:sheen .85s ease-in-out}
+}
+body :is(.btn,.bag):active{transform:scale(.97)}
+:is(.btn,.bag):focus-visible{outline:2px solid #ba8846;outline-offset:4px}
+@media(max-width:700px){body .bag{padding:7px 11px}}
+body .btn:hover,body section:nth-of-type(even) .btn:hover{
+ color:var(--text);background:linear-gradient(165deg,#ffffff30,transparent 58%,#ffffff0d),var(--glass)
+}
+#art .foundation{filter:url(#clearAlpha)}

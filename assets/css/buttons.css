@@ -1,0 +1,56 @@
+/* Shared finishes, independent of the spacing of each page. */
+body :is(button,.btn,.orderContacts a,.memberLink,.tabs a,.chatTop summary,nav a){
+ -webkit-tap-highlight-color:transparent;touch-action:manipulation
+}
+body :is(.btn,.bag,#panel .action,.orderContacts a,.memberLink,#prevStep,#refJump,#layersBtn,.chatTop summary,.filters button,.errorLinks a,.controls button,.cakeRow button:not(.refStrip button),.tasteCard>button,.close){
+ --face:linear-gradient(145deg,#fffef2c9,#fffcf065 58%,#f7e9cec7);
+ --rim:#a78954b8;--line:#b1905659;--inkBtn:#283f2c;--shine:#ffe7a4aa;
+ --lift:0 4px 11px #4e39110f;--shineX:24%;--shineY:0%;
+ -webkit-backdrop-filter:blur(14px) saturate(125%);backdrop-filter:blur(14px) saturate(125%);
+ background:radial-gradient(ellipse 75px 58px at var(--shineX) var(--shineY),var(--spot,transparent),transparent),var(--face);
+ color:var(--inkBtn);border:1px solid var(--rim);border-radius:999px;
+ box-shadow:inset 0 0 0 2px #fff9db21,inset 0 0 0 3px var(--line),inset 0 1px 2px #ffffff90,var(--lift);
+ font-family:Manrope,Arial,sans-serif;font-weight:550;letter-spacing:.01em;text-decoration:none;
+ transition:scale .32s cubic-bezier(.16,1.5,.4,1),box-shadow .3s,translate .27s,border-color .3s;
+ -webkit-touch-callout:none;user-select:none;-webkit-user-select:none
+}
+body :is(.btn,.bag,#panel .action,.orderContacts a,.memberLink,#prevStep,#refJump,.chatTop summary,.filters button,.errorLinks a,.controls button,.cakeRow button:not(.refStrip button)){position:relative}
+body :is(.btn:not(.light),#panel .action,.errorLinks a:first-child,.filters button[aria-pressed=true]){
+ --face:linear-gradient(135deg,#516646,#314b33 52%,#1d3628);--inkBtn:#fffaec;--line:#f6dfa780;--rim:#32482c;--shine:#fff3be45;
+ --lift:0 5px 14px #253d281f
+}
+body :is(#panel .action,#gate .btn,#send .btn,.chatTop summary){
+ --face:linear-gradient(125deg,#a44b5c,#852c45 55%,#681a33);--rim:#78243d;--inkBtn:#fff9ed;--line:#ffdc9980;--shine:#ffddac50
+}
+body :is(#checkout .pastryScene .btn,.orderContacts a,.chatTop .orderContacts a,section:nth-of-type(even) .btn){
+ --face:linear-gradient(135deg,#fffdf0,#f6e5c7);--inkBtn:#422a20;--rim:#b89455;--line:#b99a5c70;--shine:#fff
+}
+body :is(.btn,.bag,#panel .action,.orderContacts a,.memberLink,#prevStep,#refJump,#layersBtn,.chatTop summary,.filters button,.errorLinks a,.controls button,.cakeRow button:not(.refStrip button),.tasteCard>button,.close)::after{
+ content:"";display:block;position:absolute;inset:-1px;width:auto;height:auto;transform:none;
+ border-radius:inherit;padding:1.25px;pointer-events:none;animation:none;
+ background:radial-gradient(ellipse 80px 55px at var(--shineX) var(--shineY),#ffffed 0%,#edbb62 45%,transparent 100%),linear-gradient(115deg,#ab7938,#fff4c2 35%,#ab7938 64%,#f0cd88);
+ -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+ -webkit-mask-composite:xor;mask-composite:exclude;opacity:.42;transition:opacity .25s
+}
+body :is(#prevStep,#refJump){padding:11px 16px;font-size:14px}
+body :is(.btn,.bag):hover{transform:none}
+body :is(.btn,.bag,#panel .action,.orderContacts a,.memberLink,#prevStep,#refJump,#layersBtn,.chatTop summary,.filters button,.errorLinks a,.controls button,.cakeRow button,.tasteCard>button,.close):is(.lit,:focus-visible){
+ --spot:var(--shine);--lift:0 7px 18px #68451324
+}
+body .lit::after{opacity:1!important}
+body :is(button,a,summary):focus-visible{outline:2px solid #ad7d39;outline-offset:4px}
+body :is(.opt,.icons button,.tabs a,#steps button,.picks button,.menu,.editPhone,#leave,.textLink){transition:scale .24s,box-shadow .24s,background-color .24s}
+@media(prefers-reduced-motion:no-preference){
+ body .lit:not(.held){translate:0 -2px}
+ body :is(.held,button:active,.tabs a:active){scale:.955;transition-duration:.09s}
+ body .held{--lift:0 2px 6px #674a2320;translate:0 1px}
+ body :is(.opt,.icons button,.tabs a,#steps button,.picks button,.menu,.editPhone,#leave,.textLink):active{box-shadow:inset 0 0 0 2px #dca85599}
+}
+@media(max-width:480px){body :is(#prevStep,#refJump){padding:10px 12px;font-size:13px}}
+body :is(.btn,.bag,#panel .action,.orderContacts a,.memberLink,#prevStep,#refJump,#layersBtn,.chatTop summary,.errorLinks a,.controls button,.cakeRow button,.tasteCard>button,.close){touch-action:pan-y pinch-zoom}
+body :is(.filters .tastePicker,#sort,.filters select){border-radius:28px;background-color:#fffaf0a8;border:1px solid #aa874ea6;box-shadow:inset 0 0 0 2px #fffaf0aa,inset 0 0 0 3px #be9a6045}
+@media(prefers-reduced-motion:no-preference){
+ body .lit::after{animation:edgeLight .52s ease-out}
+ @keyframes edgeLight{from{filter:brightness(1.7);opacity:.2}to{filter:brightness(1);opacity:1}}
+}
+body #panel .orderSlip .orderContacts a:first-child{--face:linear-gradient(130deg,#4c6847,#233f30);--inkBtn:#fffaec;--line:#f6dfa780;--rim:#32482c;--shine:#fff3be45}

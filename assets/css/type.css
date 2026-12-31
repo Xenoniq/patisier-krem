@@ -1,0 +1,56 @@
+@font-face{font-family:Manrope;src:url(../fonts/manrope.ttf) format('truetype');font-weight:200 800;font-display:swap}
+:root{font-kerning:normal;font-optical-sizing:auto}
+body{font-weight:450;letter-spacing:-.012em}
+button,input,select,textarea{letter-spacing:inherit}
+header nav a,.bag,.btn,.filters button,.filters select,.filters .tastePicker,body nav a{font-weight:580}
+header nav a{white-space:nowrap;letter-spacing:-.015em}
+header nav a[aria-current]{text-underline-offset:6px}
+body .btn{letter-spacing:.005em;line-height:1.25}
+body :is(h1,h2,h3){font-kerning:normal;text-wrap:balance}
+body h1,body h2{letter-spacing:-.035em;line-height:1.01}
+body h3,.footgrid h3{letter-spacing:-.025em;line-height:1.09}
+body :is(h1,h2) em{letter-spacing:-.044em}
+body :is(.welcome,section,.caption)>small,#next,#atelier :is(.plateCaption,#eyebrow){font-weight:650;letter-spacing:.15em;line-height:1.45}
+body :is(.welcome,section,.caption)>small{font-size:clamp(10px,.83vw,13px)}
+body p,.welcome>div:not(.ornament){text-wrap:pretty}
+body section p{font-size:clamp(15px,1.27vw,20px);line-height:1.54;font-weight:450;max-width:37ch}
+body .welcome>div:not(.ornament){max-width:56ch;margin-inline:auto;line-height:1.6;font-weight:475}
+body .story p,.order .collection p,dialog p{font-size:clamp(15px,1.16vw,18px);max-width:52ch;line-height:1.65}
+.order .collection p,dialog p{margin-inline:auto}
+.collection .caption{line-height:1.55}
+.collection .caption h3{margin:10px 0}
+.catalog .item h3{font-size:clamp(25px,2.25vw,38px);margin:16px auto 10px}
+.mass,.cost,.total,.cakeRow strong,#sum,#count,#choices .bill{font-variant-numeric:lining-nums tabular-nums}
+.mass,.cost{display:inline-block;white-space:nowrap;vertical-align:middle;line-height:1.2}
+.mass{color:#695843;font-size:.9em}
+.cost{font-size:1.06em;letter-spacing:-.025em;font-weight:680;color:#33472b}
+.cost:before{content:"";display:inline-block;width:1px;height:.82em;background:#beaa86;margin:0 .8em;vertical-align:middle}
+#atelier #steps button{font-weight:560}
+#atelier #choices .opt{font-weight:555;line-height:1.32}
+#atelier #choices .opt small{font-weight:470;line-height:1.35}
+#atelier #choices .opt b{letter-spacing:-.025em}
+#atelier #choices p,#checkout #send p,#checkout .cakeRow p{line-height:1.55}
+#checkout #send label{font-weight:600}
+#checkout #send input,#checkout #send textarea,#checkout #send select{font-weight:450}
+#checkout #send .total{font-size:20px;font-weight:530;letter-spacing:-.025em}
+#about .footgrid h3{line-height:1.08}
+@media(min-width:951px) and (max-width:1110px){
+ body header{padding-inline:4% 6%}
+ body header nav{gap:1.35vw;font-size:13px}
+ body header .bag{font-size:13px}
+}
+@media(max-width:950px){header nav a{font-size:16px}}
+@media(max-aspect-ratio:1/1),(max-width:700px){
+ body section p{font-size:min(3.85vw,1.95svh);line-height:1.45;margin:1.35svh auto 1.8svh}
+ body section :is(h1,h2){line-height:.99}
+ body section small{letter-spacing:.115em}
+ body section .btn{font-size:clamp(12px,3.35vw,15px)}
+ .catalog .item h3{font-size:clamp(22px,5.6vw,29px)}
+ body .catalog .item{font-size:14px}
+ .cost:before{margin:0 .55em}
+}
+@media(max-width:370px){body section .btn{padding-inline:10px}body .catalog .item{font-size:13px}}
+.demoFlow{display:grid;gap:10px;margin-top:18px;border-top:1px solid #927b5044;padding-top:16px;text-align:left;font:15px/1.5 Manrope,sans-serif;color:#36472b;overflow-wrap:anywhere}
+.demoFlow .flag{border-left:3px solid #983850;background:#fff5ed;color:#772437;padding:10px}
+.demoFlow .btn{justify-self:start;max-width:100%;white-space:normal}
+.mockCard{color:#fff1d0;background:linear-gradient(120deg,#30442a,#647849);padding:24px 12px;border-radius:18px;line-height:2.4;margin:20px auto}
