@@ -80,7 +80,23 @@ if(data){
  }
  display('Все')
 }
-else grid.innerHTML=`<div class="story"><img class="interior" src="assets/images/studio-day.webp" alt="Витрины кондитерской и цветы под потолком"><div><h2>Патисьер <em>Крем</em></h2><p>${studioIntro}</p><a class="btn" href="fillings.html">Все начинки ⟶</a></div></div><div class="story"><div><h2>Две <em>кондитерские</em></h2><p>Выберите, где вам удобнее забрать торт в Липецке.</p><p>${pickup.join('<br>')}</p>${contactLinks}</div><img class="interior" loading="lazy" src="assets/images/studio-winter.webp" alt="Зимний вечер в кондитерской у окна с гирляндами"></div>`
+else {
+ grid.innerHTML=`
+ <div class="story dessertStory">
+   <figure class="dessertFrame">
+     <div><img src="assets/images/studio-desserts.webp" fetchpriority="high" width="1254" height="1254" alt="Бенто-торт с малиной и макаронами и два капкейка в коробке"></div>
+     <svg viewBox="0 0 500 500" aria-hidden="true" fill="none" stroke="currentColor">
+       <path class="arc" pathLength="1" d="M10 464V250a240 240 0 0 1 480 0V464"/>
+       <g class="spark" fill="currentColor" stroke="none"><path d="M72 45Q74 70 91 73Q74 75 72 101Q70 75 53 73Q70 70 72 45"/><path d="M99 36Q100 49 109 50Q100 51 99 65Q98 51 89 50Q98 49 99 36"/></g>
+     </svg>
+   </figure>
+   <div><small>Авторские десерты</small><h2>Патисьер <em>Крем</em></h2><p>${studioIntro}</p><a class="btn" href="fillings.html">Все начинки ⟶</a></div>
+ </div>
+ <div class="story">
+   <div><h2>Две <em>кондитерские</em></h2><p>Выберите, где вам удобнее забрать торт в Липецке.</p><p>${pickup.join('<br>')}</p>${contactLinks}</div>
+   <img class="interior" loading="lazy" src="assets/images/studio-day.webp" alt="Витрины кондитерской и цветы под потолком">
+ </div>`
+}
 if(page==='fillings')grid.insertAdjacentHTML('afterend','<p class="endnote">Для трайфлов можно выбрать любую из этих начинок. Состав и аллергены уточняйте в кондитерской.</p>')
 addEventListener('scroll',()=>$('header').classList.toggle('solid',scrollY>45),{passive:true})
 $('.welcome h1').insertAdjacentHTML('afterend','<div class="ornament" aria-hidden="true">'+ink('leaf')+'</div>')

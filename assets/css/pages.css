@@ -178,3 +178,20 @@ dialog .sample{max-height:47svh;object-fit:contain}
 body a.addressMap{color:inherit;text-decoration:underline;text-decoration-color:currentColor;text-decoration-thickness:1px;text-underline-offset:.22em}
 body a.addressMap:hover,body a.addressMap:focus-visible{text-decoration-thickness:2px}
 #send #pickupMap{display:inline-block;margin-top:8px;font-size:14px}
+
+/* Авторские десерты */
+.studio .dessertStory{background:radial-gradient(ellipse at 25% 40%,#fcf9e8,#e6ebd3 72%);padding-block:clamp(42px,5vw,90px)}
+.dessertFrame{position:relative;margin:0 auto;width:min(100%,530px);color:#ab7537}
+.dessertFrame>div{overflow:hidden;border-radius:50% 50% 6% 6%;box-shadow:0 20px 44px -24px #59381e66}
+.studio .dessertFrame img{display:block;height:auto;border-radius:0}
+.dessertFrame svg{position:absolute;inset:-4%;width:108%;pointer-events:none;stroke-width:1.2}
+.studio .dessertStory h2{font-size:clamp(46px,5.5vw,94px);margin:20px 0}
+@media(prefers-reduced-motion:no-preference){
+ .dessertFrame.arrived .arc{animation:drawArc 1.85s .1s ease-in-out both}
+ .dessertFrame.arrived .spark{animation:goldLight 3.5s ease-in-out infinite}
+ .dessertFrame.arrived img{animation:dessertIn 1.6s cubic-bezier(.2,.68,.2,1) backwards}
+ @keyframes drawArc{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+ @keyframes goldLight{0%,100%{opacity:.52;transform:translateY(4px)}50%{opacity:1;transform:translateY(-3px)}}
+ @keyframes dessertIn{from{transform:scale(1.09)}to{transform:scale(1)}}
+}
+@media(max-width:650px){.dessertFrame{width:92%}.studio .dessertStory{gap:42px}}
